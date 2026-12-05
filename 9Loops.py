@@ -24,5 +24,10 @@ else:
 
 
 if 10 > 5:
-print("Ten is Greater")
+    print("Ten is Greater")
+
+
+if 10 > 5:
+print("Ten is Greater") # This will give an IndentationError because the print statement is not indented properly. In Python, indentation is used to define the scope of code blocks, so it is important to maintain consistent indentation.
+
 
