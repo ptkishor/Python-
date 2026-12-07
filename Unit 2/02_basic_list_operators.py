@@ -16,4 +16,15 @@ print(result)
 subjects = ["Python", "DSA", "OS"]
 
 print("Python" in subjects)
+print("Java" not in subjects)
+
+
+marks = [85, 90, 78, 95, 88]
+
+print(len(marks))
+
+subjects = ["Python", "DSA", "OS"]
+
+for subject in subjects:
+    print(subject)
 

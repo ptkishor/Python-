@@ -1,11 +1,17 @@
 """Practical for Topic 20: Basic list operators."""
 
-first_team = ["Asha", "Ben"]
-second_team = ["Chen", "Diya"]
+list1 = [10, 20, 30]
+list2 = [40, 50, 60]
 
-# TODO 1: Join both teams with the + operator and print the result.
-# TODO 2: Repeat ["practice"] four times with the * operator.
-# TODO 3: Use in to check whether "Asha" is in the combined team.
-# TODO 4: Use not in to check whether "Eli" is absent.
+result = list1 + list2
+print(result)
 
-print("Complete the TODO steps to practise list operators.")
+print(list1 * 2)
+
+print(20 in list1)
+print(100 not in list1)
+
+print(len(list1 + list2))
+
+for list in list1 + list2:
+    print(list)
