@@ -7,3 +7,13 @@ result = list1 + list2
 print(result)
 
 
+numbers = [1, 2, 3]
+result = numbers * 3
+
+print(result)
+
+
+subjects = ["Python", "DSA", "OS"]
+
+print("Python" in subjects)
+
