@@ -1,12 +1,23 @@
 """Topic 21: Replace list items using an index or a slice."""
 
-marks = [72, 81, 68, 90]
-print("Original marks:", marks)
+subjects = ["Python", "DSA", "OS"]
 
-# Index assignment replaces one item.
-marks[2] = 75
-print("After replacing index 2:", marks)
+subjects[1] = "Java"
 
-# Slice assignment can replace a range of items.
-marks[0:2] = [78, 84]
-print("After replacing the first two items:", marks)
+print(subjects)
+
+# list_name[index] = new_value
+
+marks = [85, 90, 78, 95]
+
+marks[0] = 88
+marks[2] = 80
+
+print(marks)
+
+
+fruits = ["Apple", "Banana", "Mango"]
+
+fruits[-1] = "Orange"
+
+print(fruits)

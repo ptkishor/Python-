@@ -19,7 +19,7 @@ student3 = "Rahul"
 students = [student1, student2, student3]
 
 
-list_name = [item1, item2, item3, item4, item5]
+
 subjects = ["Python", "Java", "C++", "JavaScript", "HTML"]
 marks = [95, 90, 85, 80, 75]
 

@@ -1,16 +1,10 @@
 """Practical for Topic 21: Replacing list elements."""
 
-subjects = ["Python", "DSA", "OS"]
+marks = [85, 90, 78, 95, 88]
 
-subjects[1] = "Java"
+marks[0] = 92
+marks[2] = 82
 
-print(subjects)
-
-# list_name[index] = new_value
-
-marks = [85, 90, 78, 95]
-
-marks[0] = 88
-marks[2] = 80
+marks[-1] = 99
 
 print(marks)
