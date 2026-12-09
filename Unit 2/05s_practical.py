@@ -2,7 +2,7 @@
 
 fruits = ["Apple", "Banana", "Mango", "Orange", "Grapes"]
 
-fruits.remove("Mango")
+
 
 removed = fruits.pop(1)
 
