@@ -3,7 +3,7 @@ fruits = ["Apple", "Banana", "Mango"]
 
 #Suppose we want to add "Orange" to this list.
 
-fruits.append("Orange")
+fruits.append("Orange", "bs")
 
 print(fruits)
 

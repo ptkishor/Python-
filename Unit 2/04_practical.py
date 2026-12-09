@@ -7,6 +7,6 @@ students.insert(1, "Shivam")
 
 new_students = ["Rohit", "Vikash"]
 
-new_students.extend(students)
+students.extend(new_students)
 
-print(new_students)
+print(students)

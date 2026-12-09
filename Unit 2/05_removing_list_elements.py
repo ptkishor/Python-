@@ -1,9 +1,24 @@
 """Topic 23: Remove items with remove(), pop(), and del."""
 
-tools = ["pencil", "ruler", "eraser", "marker"]
-tools.remove("ruler")  # Removes the first matching value.
-removed_tool = tools.pop(1)  # Removes and returns the item at index 1.
-del tools[0]  # Deletes the item at index 0.
+fruits = ["Apple", "Banana", "Mango", "Orange"]
 
-print("Popped item:", removed_tool)
-print("Tools remaining:", tools)
+fruits.remove("Mango")
+
+print(fruits)
+
+
+fruitss = ["Apple", "Banana", "Mango", "Orange"]
+removed = fruitss.pop(2)
+
+print(fruitss)
+print(removed)
+
+fruitsss = ["Apple", "Banana", "Mango", "Orange"]
+del fruitsss[1]
+
+print(fruitsss)
+
+fruitssss = ["Apple", "Banana", "Mango", "Orange"]
+del fruitssss[0:2]
+
+print(fruitssss)
