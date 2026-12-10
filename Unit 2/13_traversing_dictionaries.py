@@ -1,15 +1,19 @@
 """Topic 31: Traverse dictionary keys, values, and key-value pairs."""
 
-prices = {"apple": 30, "banana": 12, "orange": 25}
+student = {
+    "name": "Prashant",
+    "age": 20,
+    "course": "CSE"
+}
 
-print("Keys:")
-for item in prices:
-    print(item)
 
-print("Values:")
-for price in prices.values():
-    print(price)
+# for key in student:
+#     print(key)
 
-print("Items:")
-for item, price in prices.items():
-    print(item, "costs", price)
+for value in student.values():
+    print(value)
+
+
+for key, value in student.item():
+    print(key, ":", value)
+    

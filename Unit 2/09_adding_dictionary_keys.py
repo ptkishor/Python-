@@ -1,10 +1,16 @@
 """Topic 27: Add new key-value pairs to a dictionary."""
 
-student = {"name": "Ben", "marks": 79}
-print("Before:", student)
+student = {
+    "name": "Prashant",
+    "age": 20
+}
 
-student["subject"] = "Python"  # Add a new key and value.
-student["passed"] = True
-student.update({"city": "Pune", "year": 1})
+student["course"] = "CSE"
 
-print("After adding details:", student)
+print(student)
+
+student = {"name": "Prashant"}
+
+student.update({"age": 20, "course": "CSE"})
+
+print(student)

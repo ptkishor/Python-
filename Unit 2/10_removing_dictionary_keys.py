@@ -1,13 +1,31 @@
 """Topic 28: Remove dictionary entries with del, pop(), and clear()."""
 
-inventory = {"pens": 12, "books": 5, "folders": 3}
-del inventory["folders"]       # Delete by key.
-removed_count = inventory.pop("books")  # Remove and return its value.
+student = {
+    "name": "Prashant",
+    "age": 20,
+    "course": "CSE"
+}
 
-print("Removed book count:", removed_count)
-print("Remaining inventory:", inventory)
+removed = student.pop("age")
 
-# clear() removes all entries from a dictionary.
-temporary = {"example": 1}
-temporary.clear()
-print("After clear():", temporary)
+print(student)
+print(removed)
+
+student = {
+    "name": "Prashant",
+    "age": 20
+}
+
+
+del student["age"]
+print(student)
+
+
+student = {
+    "name": "Prashant", 
+    "age": 20
+    }
+
+student.clear()
+
+print(student)
