@@ -1,18 +1,16 @@
 """Topic 33: Compare simple linear and nested-loop work."""
 
-values = [4, 7, 2, 9]
+'''
+1. What is Program Complexity?
+Simple meaning: Program Complexity tells us how much time and memory a program needs to execute.
 
-# One loop visits each item once: the number of visits grows with list length.
-visits = 0
-for value in values:
-    visits += 1
-print("Single-loop visits:", visits, "(linear growth, O(n))")
+Hindi mein: Kisi program ko execute hone mein kitna time aur memory lagti hai, usko program complexity kehte hain.
 
-# A nested loop visits every pair: for n items this is about n * n visits.
-pair_visits = 0
-for first in values:
-    for second in values:
-        pair_visits += 1
-print("Nested-loop visits:", pair_visits, "(quadratic growth, O(n^2))")
+Example:
 
-# Big O describes how work grows as input size grows; it is not a time in seconds.
+Suppose we have two programs that perform the same task:
+- Program A takes 2 seconds.
+- Program B takes 10 seconds.
+Generally, Program A is more time-efficient.
+'''
+
