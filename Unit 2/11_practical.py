@@ -9,4 +9,4 @@ student = {
 print(student.get("name"))
 print(student["age"])
 
-student.gett("marks", 0)
+print(student.get("marks", 0))
