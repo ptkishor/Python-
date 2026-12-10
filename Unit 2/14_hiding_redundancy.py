@@ -1,12 +1,22 @@
 """Topic 32: Hide repeated steps inside a reusable function."""
 
 # Without a helper function, formatting each message could repeat code.
-def show_result(name, score):
-    """Print one student's result in a consistent format."""
-    print("Student:", name)
-    print("Score:", score)
-    print("-" * 20)
+print("Prashant")
+print("Marks: 85")
+
+print("Rahul")
+print("Marks: 90")
+
+print("Mohit")
+print("Marks: 75")
 
 
-show_result("Asha", 82)
-show_result("Ben", 77)
+#using hiding redundancy
+
+def show_student(name, marks):
+    print("Name:", name)
+    print("Marks:", marks)
+
+show_student("Prashant", 85)
+show_student("Mohit", 90)
+show_student("Rahul", 75)

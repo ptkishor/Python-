@@ -15,4 +15,6 @@ for key, value in student.items():
     "course": "CSE"
 }
 
-    
+for key, value in student.items():
+    print(student.keys())
+    print(student.values())
