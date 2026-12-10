@@ -1,10 +1,12 @@
 """Practical for Topic 25: Sorting lists."""
 
-temperatures = [29, 24, 31, 27, 22]
+numbers = [50, 10, 40, 20, 30]
 
-# TODO 1: Print the original list.
-# TODO 2: Make an ascending sorted copy with sorted().
-# TODO 3: Make a descending sorted copy with reverse=True.
-# TODO 4: Use sort() on temperatures and print the changed original list.
+numbers.sort()
+print(numbers)
 
-print("Complete the TODO steps to practise sorting lists.")
+numberss = [50, 10, 40, 20, 30]
+new_numbers = sorted(numberss, reverse=True)
+
+print(new_numbers)
+print(numberss)
